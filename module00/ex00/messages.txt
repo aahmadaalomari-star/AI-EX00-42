@@ -1,0 +1,23 @@
+MESSAGE 1
+- Tool used: ChatGPT (free)
+- Original prompt: write me an email for my boss
+- Result: A generic thank-you email to "Dear Manager" with a [Your Name] placeholder, with no real purpose and not usable as is.
+- Improved prompt: I'm a project manager at Lumio, a 40-person lamp company. Our headquarters is moving from Light City (Ursa Minor Beta) to the planet Magrathea, and I've decided to move with the company in 5 weeks. Write a short, polite email to my manager Marek asking him: the exact date and time of the move, what each employee needs to prepare, and what costs the company covers (travel, moving, housing). Professional but friendly tone, under 150 words, with a subject line.
+- Result: A short, ready-to-send email to Marek asking 3 clear questions about the move date, what to prepare and which costs are covered.
+- What made the difference: Giving the context (my role, the move), a clear goal (the 3 questions) and constraints (tone, length) turned a generic template into a useful email.
+
+MESSAGE 2
+- Tool used: ChatGPT (free)
+- Original prompt: dinner idea
+- Result: A one-line suggestion of creamy chicken pasta (25 minutes), with no quantities, steps or info about who it is for.
+- Improved prompt: I need one dinner idea for my family of 4: two adults and two kids aged 9 and 6. We're in the middle of packing for a move, so it must take 20 minutes max, use few pots, and use simple ingredients. Kid-friendly, not spicy. Give me the dish name, ingredients list, and 5 short steps.
+- Result: A one-pan creamy chicken pasta for 4, ready in 20 minutes, not spicy, with a full ingredients list and 5 simple steps.
+- What made the difference: Describing my household, the moving situation and clear limits (time, one pan, kid-friendly) plus the format I wanted gave me a recipe I can actually cook tonight.
+
+MESSAGE 3
+- Tool used: ChatGPT (free)
+- Original prompt: explain pensions
+- Result: A long adult-level explanation with headings, pension types and financial vocabulary, far too complex for a child.
+- Improved prompt: My 9-year-old asked me why their grandmother doesn't work anymore. Explain what a pension is in a way a 9-year-old understands: simple words, a short everyday example (like a piggy bank), maximum 5 sentences, warm tone.
+- Result: A warm 5-sentence explanation comparing Grandma's pension to a piggy bank she filled while working, easy for a 9-year-old to understand.
+- What made the difference: Naming the audience (a 9-year-old) and setting the style (simple words, piggy-bank example, 5 sentences max) adapted the answer to a child.

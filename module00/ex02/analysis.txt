@@ -1,0 +1,58 @@
+1. NOTICE PERIOD IN THE LEASE
+
+The lease requires a notice period of THREE (3) MONTHS, according to Article 6.1 of the tenancy agreement.
+
+However, this period can be reduced when the tenant qualifies for an exception under the Housing Code.
+
+
+2. REDUCED NOTICE PERIOD
+
+- Possible: YES
+- Reason(s):
+  1. The property is located in Light City (Ursa Minor Beta), which is listed as a high-demand rental area.
+  2. The tenant is being relocated by their employer, Lumio, which is moving its headquarters to Magrathea.
+
+- Article(s) of the Housing Code:
+  Article L-213, paragraphs 1° and 2°.
+
+Both reasons independently qualify the tenant for a REDUCED NOTICE PERIOD OF ONE MONTH.
+
+The tenant must state the reason in the notice letter and provide supporting evidence when sending it.
+
+
+3. EARLIEST DEPARTURE
+
+- Letter sent: today
+- Estimated receipt by the landlord: in 3 days
+- Earliest possible departure: in 33 days
+- Compatible with the move in 5 weeks: YES
+- Explanation:
+
+  According to Article L-214 of the Housing Code, the notice period starts on the day the landlord receives the notice letter, not the day it is sent.
+
+  Assuming recorded delivery takes approximately 3 days, the landlord will receive the letter in 3 days.
+
+  Since the tenant qualifies for the reduced one-month notice period under Article L-213, the notice period starts upon receipt and lasts one month (approximately 30 days).
+
+  Therefore:
+  - 3 days for delivery.
+  - Approximately 30 days of notice.
+  - Total: 33 days until the earliest departure.
+
+  The planned move is in 35 days, so it is compatible with the notice period, with approximately 2 days to spare.
+
+  Alternatively, the tenant could deliver the notice letter by hand against a signed receipt, as permitted by Article L-214. In that case, the notice period would start today, allowing the tenant to leave after one month (approximately 30 days).
+
+
+4. FORBIDDEN CLAUSES
+
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|------------------------|--------------|--------------------------------------|
+| Article 4.1 | Requires the tenant to pay rent exclusively by direct debit. | Article L-220(a) |
+| Article 4.2 | Imposes a penalty of 10% of the rent for every week of late payment. | Article L-220(b) |
+| Article 7.3 | Requires the tenant to insure the home exclusively with VOGON INSURANCE, chosen by the landlord. | Article L-220(d) |
+| Article 7.5 | Completely forbids keeping any pet in the home. | Article L-220(c) |
+
+These four clauses are deemed unwritten under Article L-220. This means they have no legal effect, while the rest of the tenancy agreement remains valid.
+
+Note: Article L-220(c) allows pets, except species classified as dangerous, such as the Ravenous Bugblatter Beast of Traal.
